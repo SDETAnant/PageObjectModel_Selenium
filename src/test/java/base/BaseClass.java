@@ -25,5 +25,6 @@ public class BaseClass {
 	public void teardown()
 	{
 		driver.quit();
+		//quit method
 	}       
 }
