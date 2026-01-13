@@ -23,8 +23,11 @@ public class BaseClass {
 	}
 	@AfterMethod
 	public void teardown()
-	{
+	{ 
+		if(driver=!null)
+		{
 		driver.quit();
+		}
 		//quit method
 	}       
 }
